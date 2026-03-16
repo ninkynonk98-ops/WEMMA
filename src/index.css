@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #fef2f2;
+  --color-brand-100: #fde3e3;
+  --color-brand-200: #fccaca;
+  --color-brand-300: #f9a3a3;
+  --color-brand-400: #f06b6b;
+  --color-brand-500: #b91c1c;
+  --color-brand-600: #a11818;
+  --color-brand-700: #861414;
+  --color-brand-800: #6b1010;
+  --color-brand-900: #500c0c;
+
+  --color-amber-50: #fdf8ef;
+  --color-amber-100: #faecd3;
+  --color-amber-200: #f5d9a7;
+  --color-amber-300: #efc07b;
+  --color-amber-400: #e8a849;
+  --color-amber-500: #d4922e;
+
+  --color-slate-50: #f8fafb;
+  --color-slate-100: #f1f4f7;
+  --color-slate-200: #e2e7ed;
+  --color-slate-300: #c9d1db;
+  --color-slate-400: #9ba6b5;
+  --color-slate-500: #6b7a8d;
+  --color-slate-600: #4a5568;
+  --color-slate-700: #374151;
+  --color-slate-800: #1f2937;
+  --color-slate-900: #111827;
+
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+}
+
+/* Base */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-slate-800);
+  background: var(--color-slate-50);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scroll animations */
+.fade-up {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-up-delay-1 { transition-delay: 0.1s; }
+.fade-up-delay-2 { transition-delay: 0.2s; }
+.fade-up-delay-3 { transition-delay: 0.3s; }
+.fade-up-delay-4 { transition-delay: 0.4s; }
+.fade-up-delay-5 { transition-delay: 0.5s; }
